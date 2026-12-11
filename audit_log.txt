@@ -1,0 +1,17 @@
+2026-12-11 18:13:31 - GAME_START - SUCCESS
+2026-12-11 18:14:06 - NEW_GAME - SUCCESS
+2026-12-11 18:15:01 - CHOICE_MADE - Scene=start - Choice=Follow a voice calling for help
+2026-12-11 18:15:43 - CHOICE_MADE - Scene=lab - Choice=Talk to Dr. Chen
+2026-12-11 18:15:43 - NPC_TALK - NPC=Chen
+2026-12-11 18:16:12 - CHOICE_MADE - Scene=lab - Choice=Go to the maintenance area
+2026-12-11 18:16:16 - CHOICE_MADE - Scene=maintenance - Choice=Pick up a Wrench
+2026-12-11 18:16:16 - ITEM_ADDED - Item=Wrench
+2026-12-11 18:16:25 - CHOICE_MADE - Scene=maintenance - Choice=Pick up a Wrench
+2026-12-11 18:16:30 - CHOICE_MADE - Scene=maintenance - Choice=Go back to the lab
+2026-12-11 18:16:31 - CHOICE_MADE - Scene=lab - Choice=Talk to Dr. Chen
+2026-12-11 18:16:31 - NPC_TALK - NPC=Chen
+2026-12-11 18:16:32 - ITEM_USED - Item=Wrench - Result=ChenFreed
+2026-12-11 18:16:51 - CHOICE_MADE - Scene=lab - Choice=Go to the maintenance area
+2026-12-11 18:16:58 - SAVE_ATTEMPT - SUCCESS - File=savegame.json
+2026-12-11 18:17:05 - QUIT_TO_MENU - SUCCESS
+2026-12-11 18:17:50 - GAME_EXIT - SUCCESS
